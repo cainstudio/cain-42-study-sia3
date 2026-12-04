@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "sia3-discovery-cost-2026-11-30": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/sia3-discovery-cost-2026-11-30/",
+   "decision_id": "fd_2e10647bd47b4f57b4fe95df",
+   "ip_flagged": 0,
+   "merkle_root": "1ed62669954b659a75d08586ab8f159f85e31a7432895792824d1a8ae78f78f1",
+   "seal_label": "OMEGA-000001009",
+   "seal_number": 1009,
+   "sealed_at": "2026-11-30T10:34:14Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_sia3_offline.py: exit 0 \u00b7 }"
+  }
+ }
+}
